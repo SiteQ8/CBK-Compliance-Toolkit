@@ -28,6 +28,10 @@ docker-compose up -d
 - Docker Ready
 
 
+## Demo data
+
+The dashboard on the [demo site](https://siteq8.github.io/CBK-Compliance-Toolkit/) shows hardcoded sample results that only show how the tool works. Every brand, domain and organisation in them is fictional.
+
 ## Contact
 
 - GitHub: @SiteQ8
