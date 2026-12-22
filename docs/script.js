@@ -1,18 +1,21 @@
-document.addEventListener('DOMContentLoaded', function() {
-    const navItems = document.querySelectorAll('.nav-item');
-    navItems.forEach(item => {
-        item.addEventListener('click', function() {
-            navItems.forEach(i => i.classList.remove('active'));
-            this.classList.add('active');
-        });
-    });
+// Keeps only the controls in one state. A domain with nothing left in it goes too.
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('#filter button'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.list tbody'));
 
-    const progressBars = document.querySelectorAll('.progress div');
-    progressBars.forEach((bar, i) => {
-        const width = bar.style.width;
-        bar.style.width = '0%';
-        setTimeout(() => {
-            bar.style.width = width;
-        }, i * 100);
+  function show(state) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.show === state)); });
+    groups.forEach(function (group) {
+      var left = 0;
+      group.querySelectorAll('tr[data-s]').forEach(function (row) {
+        row.hidden = state !== '' && row.dataset.s !== state;
+        if (!row.hidden) left += 1;
+      });
+      group.hidden = left === 0;
     });
-});
+  }
+
+  buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.show); }); });
+  // a square of the dashboard leads to its control, so nothing may hide it
+  document.querySelectorAll('.cells a').forEach(function (a) { a.addEventListener('click', function () { show(''); }); });
+})();
