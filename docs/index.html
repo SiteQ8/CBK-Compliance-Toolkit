@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBK Compliance Toolkit: a sample dashboard for the 2020 framework</title>
-<meta name="description" content="A sample compliance dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020: its 36 sub domains, with their state and the maturity of each of the four domains.">
+<meta name="description" content="A sample compliance dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020: its 36 subdomains, with their state and the maturity of each of the four domains.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://siteq8.github.io/CBK-Compliance-Toolkit/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CBK Compliance Toolkit">
-<meta property="og:description" content="A sample compliance dashboard for the 2020 Cybersecurity Framework of the Central Bank of Kuwait, with its 36 sub domains.">
+<meta property="og:description" content="A sample compliance dashboard for the 2020 Cybersecurity Framework of the Central Bank of Kuwait, with its 36 subdomains.">
 <meta property="og:url" content="https://siteq8.github.io/CBK-Compliance-Toolkit/">
 <link rel="icon" type="image/svg+xml" href="about/mark.svg">
 <link rel="stylesheet" href="style.css">
@@ -23,7 +23,7 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="about/mark.svg" width="40" height="40" alt="">CBK Compliance Toolkit</a>
     <nav class="links" aria-label="Sections">
-      <a href="#controls">Sub domains</a>
+      <a href="#controls">Subdomains</a>
       <a href="#run">Run it</a>
       <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
       <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
@@ -35,7 +35,7 @@
 <main class="wrap">
   <div class="intro">
     <h1>The 2020 framework on one dashboard</h1>
-    <p>In 2020 the Central Bank of Kuwait issued a Cybersecurity Framework for the banking sector. This page lists its 36 sub domains and shows how a result against them can be put in front of management. The Cyber and Operational Resilience Framework succeeded it in December 2025, so keep this one for reference and use <a href="https://sadu.3li.info/">Sadu</a> for the framework in force.</p>
+    <p>In 2020 the Central Bank of Kuwait issued a Cybersecurity Framework for the banking sector. This page lists its 36 subdomains and shows how a result against them can be put in front of management. The Cyber and Operational Resilience Framework succeeded it in December 2025, so keep this one for reference and use <a href="https://sadu.3li.info/">Sadu</a> for the framework in force.</p>
   </div>
 
   <section class="board" id="dashboard" aria-labelledby="b-h">
@@ -52,7 +52,7 @@
     </dl>
     <div class="scroll">
       <table class="domains" id="domains">
-        <thead><tr><th scope="col">Domain</th><th scope="col">Each square is a sub domain</th><th scope="col">Maturity, out of 5</th></tr></thead>
+        <thead><tr><th scope="col">Domain</th><th scope="col">Each square is a subdomain</th><th scope="col">Maturity, out of 5</th></tr></thead>
         <tbody>
           <tr>
             <th scope="row">Governance, Risk Management, and Compliance<span>6 of 6 compliant</span></th>
@@ -81,7 +81,7 @@
 
   <section class="part" id="controls" aria-labelledby="c-h">
     <div class="between">
-      <h2 id="c-h">The 36 sub domains</h2>
+      <h2 id="c-h">The 36 subdomains</h2>
       <div class="filter" id="filter" role="group" aria-label="Show">
         <button type="button" data-show="" aria-pressed="true">All</button>
         <button type="button" data-show="y" aria-pressed="false">Compliant</button>
@@ -89,7 +89,7 @@
         <button type="button" data-show="n" aria-pressed="false">Not compliant</button>
       </div>
     </div>
-    <p class="soft">The names and numbers are those of the framework, version 1.0 of January 2020. Each sub domain held baseline controls that the entities the bank regulates had to put in place. Their text is in <a href="https://www.cbk.gov.kw/en/images/csf-feb-2020-1_v00_tcm10-148304.pdf">the document on the bank’s site</a>, and this list is also in <a href="cbk_controls.json">cbk_controls.json</a>.</p>
+    <p class="soft">The names and numbers are those of the framework, version 1.0 of January 2020. Each subdomain held baseline controls that the entities the bank regulates had to put in place. Their text is in <a href="https://www.cbk.gov.kw/en/images/csf-feb-2020-1_v00_tcm10-148304.pdf">the document on the bank’s site</a>, and this list is also in <a href="cbk_controls.json">cbk_controls.json</a>.</p>
     <table class="list">
           <tbody>
             <tr class="dom"><th scope="rowgroup" colspan="3">4. Governance, Risk Management, and Compliance</th></tr>
@@ -147,7 +147,7 @@
     <div class="two">
       <div>
         <p>A small Python server hands out this page on port 8000, and answers at <code>/health</code>.</p>
-        <p>It has no database, no sign in and no reports, it does not check any system, and the results on the page are fixed. For a working assessment use <a href="https://sadu.3li.info/">Sadu</a> or the <a href="https://siteq8.github.io/CORF/">CORF Workbook</a>.</p>
+        <p>It has no database, no sign-in and no reports, it does not check any system, and the results on the page are fixed. For a working assessment use <a href="https://sadu.3li.info/">Sadu</a> or the <a href="https://siteq8.github.io/CORF/">CORF Workbook</a>.</p>
       </div>
 <pre tabindex="0" aria-label="Commands">git clone https://github.com/SiteQ8/CBK-Compliance-Toolkit.git
 cd CBK-Compliance-Toolkit
@@ -168,7 +168,7 @@ docker compose up -d
   <div class="sq-in">
     <img src="about/mark.svg" width="52" height="52" alt="">
     <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
-    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الأداة عمل مستقل لعلي العنزي ولا تمثل بنك الكويت المركزي، والنتائج التي تعرضها عينة ثابتة لبنك غير موجود، وقد خلف إطار المرونة السيبرانية والتشغيلية إطار 2020 في ديسمبر 2025، فلا تعتمد عليها في الالتزام.</span><span data-l="en" lang="en" dir="ltr">This toolkit is independent work by Ali AlEnezi and does not represent the Central Bank of Kuwait. The results it shows are a fixed sample for a bank that does not exist. The Cyber and Operational Resilience Framework succeeded the 2020 framework in December 2025, so do not rely on this page for compliance.</span></p>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الأداة عمل مستقل لعلي العنزي ولا تمثل بنك الكويت المركزي، والنتائج التي تعرضها عينة ثابتة لبنك غير موجود، وقد حل إطار المرونة السيبرانية والتشغيلية محل إطار 2020 في ديسمبر 2025، فلا تعتمد عليها في الالتزام.</span><span data-l="en" lang="en" dir="ltr">This toolkit is independent work by Ali AlEnezi and does not represent the Central Bank of Kuwait. The results it shows are a fixed sample for a bank that does not exist. The Cyber and Operational Resilience Framework succeeded the 2020 framework in December 2025, so do not rely on this page for compliance.</span></p>
     <div class="sq-go">
       <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
       <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
@@ -181,10 +181,10 @@ docker compose up -d
   <div class="sq-card">
     <p class="sq-n"></p>
     <div aria-live="polite">
-      <div class="sq-step" data-at="#figures" hidden><h2><span data-l="ar" lang="ar" dir="rtl">النتيجة في خمسة أرقام</span><span data-l="en" lang="en" dir="ltr">The result in five figures</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نسبة المجالات الفرعية المطبقة، وعدد المطبق منها جزئيا وغير المطبق، ومتوسط النضج.</span><span data-l="en" lang="en" dir="ltr">The share of sub domains met, how many are met in part or not at all, and the average maturity.</span></p></div>
-      <div class="sq-step" data-at="#domains" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مربع لكل مجال فرعي</span><span data-l="en" lang="en" dir="ltr">A square for each sub domain</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط أي مربع فتنتقل بك الصفحة إلى مجاله الفرعي.</span><span data-l="en" lang="en" dir="ltr">Press a square and the page goes to its sub domain.</span></p></div>
+      <div class="sq-step" data-at="#figures" hidden><h2><span data-l="ar" lang="ar" dir="rtl">النتيجة في خمسة أرقام</span><span data-l="en" lang="en" dir="ltr">The result in five figures</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نسبة المجالات الفرعية المطبقة، وعدد المطبق منها جزئيا وغير المطبق، ومتوسط النضج.</span><span data-l="en" lang="en" dir="ltr">The share of subdomains met, how many are met in part or not at all, and the average maturity.</span></p></div>
+      <div class="sq-step" data-at="#domains" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مربع لكل مجال فرعي</span><span data-l="en" lang="en" dir="ltr">A square for each subdomain</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط أي مربع فتنتقل بك الصفحة إلى مجاله الفرعي.</span><span data-l="en" lang="en" dir="ltr">Press a square and the page goes to its subdomain.</span></p></div>
       <div class="sq-step" data-at="#filter" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التصفية بحسب الحالة</span><span data-l="en" lang="en" dir="ltr">One state at a time</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اعرض المطبق وحده أو المطبق جزئيا أو غير المطبق.</span><span data-l="en" lang="en" dir="ltr">Show only what is met, met in part or not met.</span></p></div>
-      <div class="sq-step" data-at=".list tbody:nth-of-type(1)" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المجالات الفرعية</span><span data-l="en" lang="en" dir="ltr">The sub domains</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تحت كل مجال رئيسي مجالاته الفرعية برقمها في الإطار وحالة كل منها.</span><span data-l="en" lang="en" dir="ltr">Each domain has its sub domains under it, by their number in the framework, with the state of each.</span></p></div>
+      <div class="sq-step" data-at=".list tbody:nth-of-type(1)" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المجالات الفرعية</span><span data-l="en" lang="en" dir="ltr">The subdomains</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تحت كل مجال رئيسي مجالاته الفرعية بأرقامها في الإطار، ومعها حالة كل منها.</span><span data-l="en" lang="en" dir="ltr">Each domain has its subdomains under it, by their number in the framework, with the state of each.</span></p></div>
       <div class="sq-step" data-at="#run .two" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التشغيل</span><span data-l="en" lang="en" dir="ltr">Run it</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ثلاثة أوامر تشغل الصفحة على جهازك.</span><span data-l="en" lang="en" dir="ltr">Three commands start the page on your own machine.</span></p></div>
     </div>
     <div class="sq-go">

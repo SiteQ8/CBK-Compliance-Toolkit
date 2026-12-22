@@ -1,4 +1,4 @@
-// Keeps only the sub domains in one state. A domain with nothing left in it goes too.
+// Keeps only the subdomains in one state. A domain with nothing left in it goes too.
 (function () {
   var buttons = Array.prototype.slice.call(document.querySelectorAll('#filter button'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('.list tbody'));
@@ -16,6 +16,6 @@
   }
 
   buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.show); }); });
-  // a square of the dashboard leads to its sub domain, so nothing may hide it
+  // a square of the dashboard leads to its subdomain, so nothing may hide it
   document.querySelectorAll('.cells a').forEach(function (a) { a.addEventListener('click', function () { show(''); }); });
 })();

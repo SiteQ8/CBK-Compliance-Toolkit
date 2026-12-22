@@ -9,9 +9,9 @@
 
 # CBK Compliance Toolkit
 
-A sample dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020. It lists the 36 sub domains of the framework in its four domains, and shows how a bank's result against them can be put in front of management.
+A sample dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020. It lists the 36 subdomains of the framework in its four domains, and shows how a bank's result against them can be put in front of management.
 
-The Cyber and Operational Resilience Framework succeeded it in December 2025, and this repository stays as a reference for the earlier one. For the framework in force use [Sadu](https://sadu.3li.info/), the register that is kept up to date, or the [CORF Workbook](https://siteq8.github.io/CORF/) for a full self assessment.
+The Cyber and Operational Resilience Framework succeeded it in December 2025, and this repository stays as a reference for the earlier one. For the framework in force use [Sadu](https://sadu.3li.info/), the register that is kept up to date, or the [CORF Workbook](https://siteq8.github.io/CORF/) for a full self-assessment.
 
 Open it at **https://siteq8.github.io/CBK-Compliance-Toolkit/**
 
@@ -21,8 +21,8 @@ Open it at **https://siteq8.github.io/CBK-Compliance-Toolkit/**
 
 | File | What it is |
 | --- | --- |
-| `docs/index.html` | The dashboard: five figures, a square for each sub domain, the maturity of each domain, and the 36 sub domains with a filter by state |
-| `docs/cbk_controls.json` | The four domains and their 36 sub domains, as data |
+| `docs/index.html` | The dashboard: five figures, a square for each subdomain, the maturity of each domain, and the 36 subdomains with a filter by state |
+| `docs/cbk_controls.json` | The four domains and their 36 subdomains, as data |
 | `app/main.py` | A small server that hands out the page |
 
 The four domains are Governance, Risk Management, and Compliance; Technology and Operations; Third Party Security; and Protection of Electronic Payment Systems. Names and numbers follow version 1.0 of January 2020, which the bank announced in [February 2020](https://www.cbk.gov.kw/en/cbk-news/announcements-and-press-releases/press-releases/2020/02/202002181127-cbk-introduces-cyber-security-framework-for-the-kuwaiti-banking-sector). The text is in [the document on its site](https://www.cbk.gov.kw/en/images/csf-feb-2020-1_v00_tcm10-148304.pdf).
@@ -50,7 +50,7 @@ uvicorn app.main:app --port 8000
 
 ## Limits
 
-It does not run an assessment, check any system or write reports, and it has no database and no sign in. It stops at the sub domains and does not carry the controls under them: the text the bank issued is the reference. It is not affiliated with or endorsed by the Central Bank of Kuwait.
+It does not run an assessment, check any system or write reports, and it has no database and no sign-in. It stops at the subdomains and does not carry the controls under them: the text the bank issued is the reference. It is not affiliated with or endorsed by the Central Bank of Kuwait.
 
 <!-- about -->
 ## The author and the book
@@ -59,10 +59,10 @@ It does not run an assessment, check any system or write reports, and it has no 
 
 CBK Compliance Toolkit is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The toolkit keeps the 36 sub domains of the 2020 framework in one list, so the book can say what the framework after it added and what it left out. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The toolkit keeps the 36 subdomains of the 2020 framework in one list, so the book can say what the framework after it added and what it left out. It adds:
 
 - What the 2020 framework covered, before the resilience framework took its place (chapter 4, Laws, Regulations, and Standards)
-- An exercise in ranking gaps, with two sub domains not met and five met in part (chapter 5, Principles of Security Engineering and Risk)
+- An exercise in ranking gaps, with two subdomains not met and five met in part (chapter 5, Principles of Security Engineering and Risk)
 - One page that tells a board where the bank stands (chapter 17, Financial Services Security)
 
 The [About page](https://siteq8.github.io/CBK-Compliance-Toolkit/about/) shows where each of these lands in the book.
