@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBK Compliance Toolkit: a sample dashboard for the 2020 framework</title>
-<meta name="description" content="A sample compliance dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020: 33 controls in five domains, with their state and the maturity of each domain.">
+<meta name="description" content="A sample compliance dashboard for the Cybersecurity Framework that the Central Bank of Kuwait issued in 2020: its 36 sub domains, with their state and the maturity of each of the four domains.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://siteq8.github.io/CBK-Compliance-Toolkit/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CBK Compliance Toolkit">
-<meta property="og:description" content="A sample compliance dashboard for the 2020 Cybersecurity Framework of the Central Bank of Kuwait, with its 33 controls.">
+<meta property="og:description" content="A sample compliance dashboard for the 2020 Cybersecurity Framework of the Central Bank of Kuwait, with its 36 sub domains.">
 <meta property="og:url" content="https://siteq8.github.io/CBK-Compliance-Toolkit/">
 <link rel="icon" type="image/svg+xml" href="about/mark.svg">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="about/guide.css">
 <meta property="og:image" content="https://siteq8.github.io/CBK-Compliance-Toolkit/about/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <a class="skip" href="#dashboard">Skip to the dashboard</a>
@@ -23,7 +23,7 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="about/mark.svg" width="40" height="40" alt="">CBK Compliance Toolkit</a>
     <nav class="links" aria-label="Sections">
-      <a href="#controls">The controls</a>
+      <a href="#controls">Sub domains</a>
       <a href="#run">Run it</a>
       <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
       <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
@@ -35,7 +35,7 @@
 <main class="wrap">
   <div class="intro">
     <h1>The 2020 framework on one dashboard</h1>
-    <p>In 2020 the Central Bank of Kuwait issued a Cybersecurity Framework for banks. This page lists 33 of its controls and shows how a result against them can be put in front of management. The bank replaced that framework in December 2025, so keep this one for reference and use <a href="https://sadu.3li.info/">Sadu</a> for the framework in force.</p>
+    <p>In 2020 the Central Bank of Kuwait issued a Cybersecurity Framework for the banking sector. This page lists its 36 sub domains and shows how a result against them can be put in front of management. The Cyber and Operational Resilience Framework succeeded it in December 2025, so keep this one for reference and use <a href="https://sadu.3li.info/">Sadu</a> for the framework in force.</p>
   </div>
 
   <section class="board" id="dashboard" aria-labelledby="b-h">
@@ -44,40 +44,35 @@
       <p><strong>Sample data.</strong> The bank does not exist and the results are fixed in the page to show how the dashboard reads.</p>
     </div>
     <dl class="figures" id="figures">
-      <div><dt>Compliance</dt><dd>79%</dd></div>
-      <div><dt>Compliant</dt><dd class="y">26</dd></div>
+      <div><dt>Compliance</dt><dd>81%</dd></div>
+      <div><dt>Compliant</dt><dd class="y">29</dd></div>
       <div><dt>Partly</dt><dd class="p">5</dd></div>
       <div><dt>Not compliant</dt><dd class="n">2</dd></div>
       <div><dt>Average maturity, out of 5</dt><dd>3.5</dd></div>
     </dl>
     <div class="scroll">
       <table class="domains" id="domains">
-        <thead><tr><th scope="col">Domain</th><th scope="col">Each square is a control</th><th scope="col">Maturity, 1 to 5</th></tr></thead>
+        <thead><tr><th scope="col">Domain</th><th scope="col">Each square is a sub domain</th><th scope="col">Maturity, out of 5</th></tr></thead>
         <tbody>
           <tr>
-            <th scope="row">Governance, Risk Management, and Compliance<span>7 of 7 compliant</span></th>
-            <td class="cells"><a class="y" href="#D1.C1" title="CISO Appointment, compliant"><span class="unseen">CISO Appointment, compliant</span></a><a class="y" href="#D1.C2" title="Cybersecurity Governance Committee, compliant"><span class="unseen">Cybersecurity Governance Committee, compliant</span></a><a class="y" href="#D1.C3" title="Cybersecurity Policy Framework, compliant"><span class="unseen">Cybersecurity Policy Framework, compliant</span></a><a class="y" href="#D1.C4" title="Risk Assessment Process, compliant"><span class="unseen">Risk Assessment Process, compliant</span></a><a class="y" href="#D1.C5" title="Regulatory Compliance, compliant"><span class="unseen">Regulatory Compliance, compliant</span></a><a class="y" href="#D1.C6" title="Independent Audit, compliant"><span class="unseen">Independent Audit, compliant</span></a><a class="y" href="#D1.C7" title="Board Reporting, compliant"><span class="unseen">Board Reporting, compliant</span></a></td>
+            <th scope="row">Governance, Risk Management, and Compliance<span>6 of 6 compliant</span></th>
+            <td><div class="cells"><a class="y" href="#s4.1" title="4.1 Governance, compliant"><span class="unseen">4.1 Governance, compliant</span></a><a class="y" href="#s4.2" title="4.2 Cybersecurity Strategy, compliant"><span class="unseen">4.2 Cybersecurity Strategy, compliant</span></a><a class="y" href="#s4.3" title="4.3 Cybersecurity Policy, compliant"><span class="unseen">4.3 Cybersecurity Policy, compliant</span></a><a class="y" href="#s4.4" title="4.4 Cybersecurity Risk Management, compliant"><span class="unseen">4.4 Cybersecurity Risk Management, compliant</span></a><a class="y" href="#s4.5" title="4.5 Compliance, compliant"><span class="unseen">4.5 Compliance, compliant</span></a><a class="y" href="#s4.6" title="4.6 Independent Audit, compliant"><span class="unseen">4.6 Independent Audit, compliant</span></a></div></td>
             <td class="mat"><b>4.2</b><span class="track" aria-hidden="true"><i style="width:84%"></i></span></td>
           </tr>
           <tr>
-            <th scope="row">Technology and Operations<span>7 of 8 compliant</span></th>
-            <td class="cells"><a class="y" href="#D2.C1" title="Network Segmentation, compliant"><span class="unseen">Network Segmentation, compliant</span></a><a class="y" href="#D2.C2" title="Endpoint Protection, compliant"><span class="unseen">Endpoint Protection, compliant</span></a><a class="y" href="#D2.C3" title="Intrusion Detection Systems, compliant"><span class="unseen">Intrusion Detection Systems, compliant</span></a><a class="y" href="#D2.C4" title="Access Control, compliant"><span class="unseen">Access Control, compliant</span></a><a class="y" href="#D2.C5" title="Security Logging, compliant"><span class="unseen">Security Logging, compliant</span></a><a class="p" href="#D2.C6" title="Vulnerability Management, partly compliant"><span class="unseen">Vulnerability Management, partly compliant</span></a><a class="y" href="#D2.C7" title="Data Encryption, compliant"><span class="unseen">Data Encryption, compliant</span></a><a class="y" href="#D2.C8" title="Secure Configuration, compliant"><span class="unseen">Secure Configuration, compliant</span></a></td>
-            <td class="mat"><b>3.8</b><span class="track" aria-hidden="true"><i style="width:76%"></i></span></td>
+            <th scope="row">Technology and Operations<span>17 of 21 compliant</span></th>
+            <td><div class="cells"><a class="y" href="#s5.1" title="5.1 Security Architecture Design, compliant"><span class="unseen">5.1 Security Architecture Design, compliant</span></a><a class="y" href="#s5.2" title="5.2 Asset Management and Classification, compliant"><span class="unseen">5.2 Asset Management and Classification, compliant</span></a><a class="y" href="#s5.3" title="5.3 Infrastructure Security, compliant"><span class="unseen">5.3 Infrastructure Security, compliant</span></a><a class="y" href="#s5.4" title="5.4 Secure Software Lifecycle Management, compliant"><span class="unseen">5.4 Secure Software Lifecycle Management, compliant</span></a><a class="y" href="#s5.5" title="5.5 Security Considerations for Emerging Technologies, compliant"><span class="unseen">5.5 Security Considerations for Emerging Technologies, compliant</span></a><a class="y" href="#s5.6" title="5.6 Access Control Management, compliant"><span class="unseen">5.6 Access Control Management, compliant</span></a><a class="y" href="#s5.7" title="5.7 Cryptography, compliant"><span class="unseen">5.7 Cryptography, compliant</span></a><a class="y" href="#s5.8" title="5.8 Change and Release Management, compliant"><span class="unseen">5.8 Change and Release Management, compliant</span></a><a class="y" href="#s5.9" title="5.9 Capacity Management, compliant"><span class="unseen">5.9 Capacity Management, compliant</span></a><a class="y" href="#s5.10" title="5.10 Data Privacy and Security, compliant"><span class="unseen">5.10 Data Privacy and Security, compliant</span></a><a class="y" href="#s5.11" title="5.11 Email Security, compliant"><span class="unseen">5.11 Email Security, compliant</span></a><a class="y" href="#s5.12" title="5.12 Portable Device Security, compliant"><span class="unseen">5.12 Portable Device Security, compliant</span></a><a class="y" href="#s5.13" title="5.13 Reputation Protection, compliant"><span class="unseen">5.13 Reputation Protection, compliant</span></a><a class="y" href="#s5.14" title="5.14 Logging, Monitoring and Security Incident Management, compliant"><span class="unseen">5.14 Logging, Monitoring and Security Incident Management, compliant</span></a><a class="p" href="#s5.15" title="5.15 Vulnerability Management, partly compliant"><span class="unseen">5.15 Vulnerability Management, partly compliant</span></a><a class="y" href="#s5.16" title="5.16 Human Resource Security, compliant"><span class="unseen">5.16 Human Resource Security, compliant</span></a><a class="y" href="#s5.17" title="5.17 Security Awareness and Training, compliant"><span class="unseen">5.17 Security Awareness and Training, compliant</span></a><a class="y" href="#s5.18" title="5.18 Physical and Environmental Security, compliant"><span class="unseen">5.18 Physical and Environmental Security, compliant</span></a><a class="p" href="#s5.19" title="5.19 Business Continuity and Disaster Recovery, partly compliant"><span class="unseen">5.19 Business Continuity and Disaster Recovery, partly compliant</span></a><a class="n" href="#s5.20" title="5.20 Cyber Crisis Management, not compliant"><span class="unseen">5.20 Cyber Crisis Management, not compliant</span></a><a class="p" href="#s5.21" title="5.21 Cyber Threat Intelligence Management, partly compliant"><span class="unseen">5.21 Cyber Threat Intelligence Management, partly compliant</span></a></div></td>
+            <td class="mat"><b>3.6</b><span class="track" aria-hidden="true"><i style="width:72%"></i></span></td>
           </tr>
           <tr>
-            <th scope="row">Third-Party and Cloud Risk Management<span>3 of 6 compliant</span></th>
-            <td class="cells"><a class="y" href="#D3.C1" title="Third-Party Risk Assessment, compliant"><span class="unseen">Third-Party Risk Assessment, compliant</span></a><a class="n" href="#D3.C2" title="Vendor Due Diligence, not compliant"><span class="unseen">Vendor Due Diligence, not compliant</span></a><a class="p" href="#D3.C3" title="Cloud Security Controls, partly compliant"><span class="unseen">Cloud Security Controls, partly compliant</span></a><a class="y" href="#D3.C4" title="Service Level Agreements, compliant"><span class="unseen">Service Level Agreements, compliant</span></a><a class="p" href="#D3.C5" title="Continuous Vendor Monitoring, partly compliant"><span class="unseen">Continuous Vendor Monitoring, partly compliant</span></a><a class="y" href="#D3.C6" title="Data Protection, compliant"><span class="unseen">Data Protection, compliant</span></a></td>
+            <th scope="row">Third Party Security<span>0 of 2 compliant</span></th>
+            <td><div class="cells"><a class="n" href="#s6.1" title="6.1 Third Party Outsourcing, not compliant"><span class="unseen">6.1 Third Party Outsourcing, not compliant</span></a><a class="p" href="#s6.2" title="6.2 Cloud Security, partly compliant"><span class="unseen">6.2 Cloud Security, partly compliant</span></a></div></td>
             <td class="mat"><b>2.9</b><span class="track" aria-hidden="true"><i style="width:58%"></i></span></td>
           </tr>
           <tr>
-            <th scope="row">Incident Response and Crisis Management<span>5 of 7 compliant</span></th>
-            <td class="cells"><a class="y" href="#D4.C1" title="Incident Response Plan, compliant"><span class="unseen">Incident Response Plan, compliant</span></a><a class="y" href="#D4.C2" title="Incident Detection, compliant"><span class="unseen">Incident Detection, compliant</span></a><a class="y" href="#D4.C3" title="Incident Categorization, compliant"><span class="unseen">Incident Categorization, compliant</span></a><a class="y" href="#D4.C4" title="CBK Notification, compliant"><span class="unseen">CBK Notification, compliant</span></a><a class="y" href="#D4.C5" title="Recovery Procedures, compliant"><span class="unseen">Recovery Procedures, compliant</span></a><a class="p" href="#D4.C6" title="Tabletop Exercises, partly compliant"><span class="unseen">Tabletop Exercises, partly compliant</span></a><a class="n" href="#D4.C7" title="Lessons Learned, not compliant"><span class="unseen">Lessons Learned, not compliant</span></a></td>
-            <td class="mat"><b>3.5</b><span class="track" aria-hidden="true"><i style="width:70%"></i></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Electronic Payment Systems Security<span>4 of 5 compliant</span></th>
-            <td class="cells"><a class="y" href="#D5.C1" title="Payment Channel Security, compliant"><span class="unseen">Payment Channel Security, compliant</span></a><a class="p" href="#D5.C2" title="Transaction Monitoring, partly compliant"><span class="unseen">Transaction Monitoring, partly compliant</span></a><a class="y" href="#D5.C3" title="SWIFT CSCF Alignment, compliant"><span class="unseen">SWIFT CSCF Alignment, compliant</span></a><a class="y" href="#D5.C4" title="Payment Authentication, compliant"><span class="unseen">Payment Authentication, compliant</span></a><a class="y" href="#D5.C5" title="Payment System Segregation, compliant"><span class="unseen">Payment System Segregation, compliant</span></a></td>
-            <td class="mat"><b>3.1</b><span class="track" aria-hidden="true"><i style="width:62%"></i></span></td>
+            <th scope="row">Protection of Electronic Payment Systems<span>6 of 7 compliant</span></th>
+            <td><div class="cells"><a class="y" href="#s7.1" title="7.1 Common Security Controls for Electronic Payment Systems, compliant"><span class="unseen">7.1 Common Security Controls for Electronic Payment Systems, compliant</span></a><a class="p" href="#s7.2" title="7.2 Electronic Payment Transaction Monitoring, partly compliant"><span class="unseen">7.2 Electronic Payment Transaction Monitoring, partly compliant</span></a><a class="y" href="#s7.3" title="7.3 Online Banking Security, compliant"><span class="unseen">7.3 Online Banking Security, compliant</span></a><a class="y" href="#s7.4" title="7.4 Mobile Banking Security, compliant"><span class="unseen">7.4 Mobile Banking Security, compliant</span></a><a class="y" href="#s7.5" title="7.5 Payment Card Information, compliant"><span class="unseen">7.5 Payment Card Information, compliant</span></a><a class="y" href="#s7.6" title="7.6 Customer Self Service Machines, compliant"><span class="unseen">7.6 Customer Self Service Machines, compliant</span></a><a class="y" href="#s7.7" title="7.7 Contactless Technology, compliant"><span class="unseen">7.7 Contactless Technology, compliant</span></a></div></td>
+            <td class="mat"><b>3.3</b><span class="track" aria-hidden="true"><i style="width:66%"></i></span></td>
           </tr>
         </tbody>
       </table>
@@ -86,7 +81,7 @@
 
   <section class="part" id="controls" aria-labelledby="c-h">
     <div class="between">
-      <h2 id="c-h">The 33 controls</h2>
+      <h2 id="c-h">The 36 sub domains</h2>
       <div class="filter" id="filter" role="group" aria-label="Show">
         <button type="button" data-show="" aria-pressed="true">All</button>
         <button type="button" data-show="y" aria-pressed="false">Compliant</button>
@@ -94,55 +89,55 @@
         <button type="button" data-show="n" aria-pressed="false">Not compliant</button>
       </div>
     </div>
-    <p class="soft">Short names for what the framework asked for, in its five domains. All of them were mandatory. The same list is in <a href="cbk_controls.json">cbk_controls.json</a>.</p>
+    <p class="soft">The names and numbers are those of the framework, version 1.0 of January 2020. Each sub domain held baseline controls that the entities the bank regulates had to put in place. Their text is in <a href="https://www.cbk.gov.kw/en/images/csf-feb-2020-1_v00_tcm10-148304.pdf">the document on the bank’s site</a>, and this list is also in <a href="cbk_controls.json">cbk_controls.json</a>.</p>
     <table class="list">
           <tbody>
-            <tr class="dom"><th scope="rowgroup" colspan="3">Governance, Risk Management, and Compliance</th></tr>
-            <tr id="D1.C1" data-s="y"><td class="id">D1.C1</td><td>CISO Appointment</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C2" data-s="y"><td class="id">D1.C2</td><td>Cybersecurity Governance Committee</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C3" data-s="y"><td class="id">D1.C3</td><td>Cybersecurity Policy Framework</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C4" data-s="y"><td class="id">D1.C4</td><td>Risk Assessment Process</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C5" data-s="y"><td class="id">D1.C5</td><td>Regulatory Compliance</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C6" data-s="y"><td class="id">D1.C6</td><td>Independent Audit</td><td class="st y">Compliant</td></tr>
-            <tr id="D1.C7" data-s="y"><td class="id">D1.C7</td><td>Board Reporting</td><td class="st y">Compliant</td></tr>
+            <tr class="dom"><th scope="rowgroup" colspan="3">4. Governance, Risk Management, and Compliance</th></tr>
+            <tr id="s4.1" data-s="y"><td class="id">4.1</td><td>Governance</td><td class="st y">Compliant</td></tr>
+            <tr id="s4.2" data-s="y"><td class="id">4.2</td><td>Cybersecurity Strategy</td><td class="st y">Compliant</td></tr>
+            <tr id="s4.3" data-s="y"><td class="id">4.3</td><td>Cybersecurity Policy</td><td class="st y">Compliant</td></tr>
+            <tr id="s4.4" data-s="y"><td class="id">4.4</td><td>Cybersecurity Risk Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s4.5" data-s="y"><td class="id">4.5</td><td>Compliance</td><td class="st y">Compliant</td></tr>
+            <tr id="s4.6" data-s="y"><td class="id">4.6</td><td>Independent Audit</td><td class="st y">Compliant</td></tr>
           </tbody>
           <tbody>
-            <tr class="dom"><th scope="rowgroup" colspan="3">Technology and Operations</th></tr>
-            <tr id="D2.C1" data-s="y"><td class="id">D2.C1</td><td>Network Segmentation</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C2" data-s="y"><td class="id">D2.C2</td><td>Endpoint Protection</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C3" data-s="y"><td class="id">D2.C3</td><td>Intrusion Detection Systems</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C4" data-s="y"><td class="id">D2.C4</td><td>Access Control</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C5" data-s="y"><td class="id">D2.C5</td><td>Security Logging</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C6" data-s="p"><td class="id">D2.C6</td><td>Vulnerability Management</td><td class="st p">Partly compliant</td></tr>
-            <tr id="D2.C7" data-s="y"><td class="id">D2.C7</td><td>Data Encryption</td><td class="st y">Compliant</td></tr>
-            <tr id="D2.C8" data-s="y"><td class="id">D2.C8</td><td>Secure Configuration</td><td class="st y">Compliant</td></tr>
+            <tr class="dom"><th scope="rowgroup" colspan="3">5. Technology and Operations</th></tr>
+            <tr id="s5.1" data-s="y"><td class="id">5.1</td><td>Security Architecture Design</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.2" data-s="y"><td class="id">5.2</td><td>Asset Management and Classification</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.3" data-s="y"><td class="id">5.3</td><td>Infrastructure Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.4" data-s="y"><td class="id">5.4</td><td>Secure Software Lifecycle Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.5" data-s="y"><td class="id">5.5</td><td>Security Considerations for Emerging Technologies</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.6" data-s="y"><td class="id">5.6</td><td>Access Control Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.7" data-s="y"><td class="id">5.7</td><td>Cryptography</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.8" data-s="y"><td class="id">5.8</td><td>Change and Release Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.9" data-s="y"><td class="id">5.9</td><td>Capacity Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.10" data-s="y"><td class="id">5.10</td><td>Data Privacy and Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.11" data-s="y"><td class="id">5.11</td><td>Email Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.12" data-s="y"><td class="id">5.12</td><td>Portable Device Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.13" data-s="y"><td class="id">5.13</td><td>Reputation Protection</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.14" data-s="y"><td class="id">5.14</td><td>Logging, Monitoring and Security Incident Management</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.15" data-s="p"><td class="id">5.15</td><td>Vulnerability Management</td><td class="st p">Partly compliant</td></tr>
+            <tr id="s5.16" data-s="y"><td class="id">5.16</td><td>Human Resource Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.17" data-s="y"><td class="id">5.17</td><td>Security Awareness and Training</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.18" data-s="y"><td class="id">5.18</td><td>Physical and Environmental Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s5.19" data-s="p"><td class="id">5.19</td><td>Business Continuity and Disaster Recovery</td><td class="st p">Partly compliant</td></tr>
+            <tr id="s5.20" data-s="n"><td class="id">5.20</td><td>Cyber Crisis Management</td><td class="st n">Not compliant</td></tr>
+            <tr id="s5.21" data-s="p"><td class="id">5.21</td><td>Cyber Threat Intelligence Management</td><td class="st p">Partly compliant</td></tr>
           </tbody>
           <tbody>
-            <tr class="dom"><th scope="rowgroup" colspan="3">Third-Party and Cloud Risk Management</th></tr>
-            <tr id="D3.C1" data-s="y"><td class="id">D3.C1</td><td>Third-Party Risk Assessment</td><td class="st y">Compliant</td></tr>
-            <tr id="D3.C2" data-s="n"><td class="id">D3.C2</td><td>Vendor Due Diligence</td><td class="st n">Not compliant</td></tr>
-            <tr id="D3.C3" data-s="p"><td class="id">D3.C3</td><td>Cloud Security Controls</td><td class="st p">Partly compliant</td></tr>
-            <tr id="D3.C4" data-s="y"><td class="id">D3.C4</td><td>Service Level Agreements</td><td class="st y">Compliant</td></tr>
-            <tr id="D3.C5" data-s="p"><td class="id">D3.C5</td><td>Continuous Vendor Monitoring</td><td class="st p">Partly compliant</td></tr>
-            <tr id="D3.C6" data-s="y"><td class="id">D3.C6</td><td>Data Protection</td><td class="st y">Compliant</td></tr>
+            <tr class="dom"><th scope="rowgroup" colspan="3">6. Third Party Security</th></tr>
+            <tr id="s6.1" data-s="n"><td class="id">6.1</td><td>Third Party Outsourcing</td><td class="st n">Not compliant</td></tr>
+            <tr id="s6.2" data-s="p"><td class="id">6.2</td><td>Cloud Security</td><td class="st p">Partly compliant</td></tr>
           </tbody>
           <tbody>
-            <tr class="dom"><th scope="rowgroup" colspan="3">Incident Response and Crisis Management</th></tr>
-            <tr id="D4.C1" data-s="y"><td class="id">D4.C1</td><td>Incident Response Plan</td><td class="st y">Compliant</td></tr>
-            <tr id="D4.C2" data-s="y"><td class="id">D4.C2</td><td>Incident Detection</td><td class="st y">Compliant</td></tr>
-            <tr id="D4.C3" data-s="y"><td class="id">D4.C3</td><td>Incident Categorization</td><td class="st y">Compliant</td></tr>
-            <tr id="D4.C4" data-s="y"><td class="id">D4.C4</td><td>CBK Notification</td><td class="st y">Compliant</td></tr>
-            <tr id="D4.C5" data-s="y"><td class="id">D4.C5</td><td>Recovery Procedures</td><td class="st y">Compliant</td></tr>
-            <tr id="D4.C6" data-s="p"><td class="id">D4.C6</td><td>Tabletop Exercises</td><td class="st p">Partly compliant</td></tr>
-            <tr id="D4.C7" data-s="n"><td class="id">D4.C7</td><td>Lessons Learned</td><td class="st n">Not compliant</td></tr>
-          </tbody>
-          <tbody>
-            <tr class="dom"><th scope="rowgroup" colspan="3">Electronic Payment Systems Security</th></tr>
-            <tr id="D5.C1" data-s="y"><td class="id">D5.C1</td><td>Payment Channel Security</td><td class="st y">Compliant</td></tr>
-            <tr id="D5.C2" data-s="p"><td class="id">D5.C2</td><td>Transaction Monitoring</td><td class="st p">Partly compliant</td></tr>
-            <tr id="D5.C3" data-s="y"><td class="id">D5.C3</td><td>SWIFT CSCF Alignment</td><td class="st y">Compliant</td></tr>
-            <tr id="D5.C4" data-s="y"><td class="id">D5.C4</td><td>Payment Authentication</td><td class="st y">Compliant</td></tr>
-            <tr id="D5.C5" data-s="y"><td class="id">D5.C5</td><td>Payment System Segregation</td><td class="st y">Compliant</td></tr>
+            <tr class="dom"><th scope="rowgroup" colspan="3">7. Protection of Electronic Payment Systems</th></tr>
+            <tr id="s7.1" data-s="y"><td class="id">7.1</td><td>Common Security Controls for Electronic Payment Systems</td><td class="st y">Compliant</td></tr>
+            <tr id="s7.2" data-s="p"><td class="id">7.2</td><td>Electronic Payment Transaction Monitoring</td><td class="st p">Partly compliant</td></tr>
+            <tr id="s7.3" data-s="y"><td class="id">7.3</td><td>Online Banking Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s7.4" data-s="y"><td class="id">7.4</td><td>Mobile Banking Security</td><td class="st y">Compliant</td></tr>
+            <tr id="s7.5" data-s="y"><td class="id">7.5</td><td>Payment Card Information</td><td class="st y">Compliant</td></tr>
+            <tr id="s7.6" data-s="y"><td class="id">7.6</td><td>Customer Self Service Machines</td><td class="st y">Compliant</td></tr>
+            <tr id="s7.7" data-s="y"><td class="id">7.7</td><td>Contactless Technology</td><td class="st y">Compliant</td></tr>
           </tbody>
     </table>
   </section>
@@ -173,7 +168,7 @@ docker compose up -d
   <div class="sq-in">
     <img src="about/mark.svg" width="52" height="52" alt="">
     <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
-    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الأداة عمل مستقل لعلي العنزي ولا تمثل بنك الكويت المركزي، والنتائج التي تعرضها عينة ثابتة لبنك غير موجود، وقد حل إطار المرونة السيبرانية والتشغيلية محل إطار 2020 في ديسمبر 2025، فلا تعتمد عليها في الالتزام.</span><span data-l="en" lang="en" dir="ltr">This toolkit is independent work by Ali AlEnezi and does not represent the Central Bank of Kuwait. The results it shows are a fixed sample for a bank that does not exist. The Cyber and Operational Resilience Framework replaced the 2020 framework in December 2025, so do not rely on this page for compliance.</span></p>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الأداة عمل مستقل لعلي العنزي ولا تمثل بنك الكويت المركزي، والنتائج التي تعرضها عينة ثابتة لبنك غير موجود، وقد خلف إطار المرونة السيبرانية والتشغيلية إطار 2020 في ديسمبر 2025، فلا تعتمد عليها في الالتزام.</span><span data-l="en" lang="en" dir="ltr">This toolkit is independent work by Ali AlEnezi and does not represent the Central Bank of Kuwait. The results it shows are a fixed sample for a bank that does not exist. The Cyber and Operational Resilience Framework succeeded the 2020 framework in December 2025, so do not rely on this page for compliance.</span></p>
     <div class="sq-go">
       <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
       <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
@@ -186,10 +181,10 @@ docker compose up -d
   <div class="sq-card">
     <p class="sq-n"></p>
     <div aria-live="polite">
-      <div class="sq-step" data-at="#figures" hidden><h2><span data-l="ar" lang="ar" dir="rtl">النتيجة في خمسة أرقام</span><span data-l="en" lang="en" dir="ltr">The result in five figures</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نسبة الضوابط المطبقة، وعدد المطبق جزئيا وغير المطبق، ومتوسط النضج.</span><span data-l="en" lang="en" dir="ltr">The share of controls met, how many are met in part or not at all, and the average maturity.</span></p></div>
-      <div class="sq-step" data-at="#domains" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مربع لكل ضابط</span><span data-l="en" lang="en" dir="ltr">A square for each control</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط أي مربع فتنتقل بك الصفحة إلى ضابطه.</span><span data-l="en" lang="en" dir="ltr">Press a square and the page goes to its control.</span></p></div>
-      <div class="sq-step" data-at="#filter" hidden><h2><span data-l="ar" lang="ar" dir="rtl">حالة واحدة</span><span data-l="en" lang="en" dir="ltr">One state at a time</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اعرض المطبق وحده أو المطبق جزئيا أو غير المطبق.</span><span data-l="en" lang="en" dir="ltr">Show only what is met, met in part or not met.</span></p></div>
-      <div class="sq-step" data-at=".list tbody:nth-of-type(3)" hidden><h2><span data-l="ar" lang="ar" dir="rtl">ضوابط المجال</span><span data-l="en" lang="en" dir="ltr">The controls of a domain</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تحت كل مجال ضوابطه وحالة كل منها.</span><span data-l="en" lang="en" dir="ltr">Each domain has its controls under it, with the state of each.</span></p></div>
+      <div class="sq-step" data-at="#figures" hidden><h2><span data-l="ar" lang="ar" dir="rtl">النتيجة في خمسة أرقام</span><span data-l="en" lang="en" dir="ltr">The result in five figures</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نسبة المجالات الفرعية المطبقة، وعدد المطبق منها جزئيا وغير المطبق، ومتوسط النضج.</span><span data-l="en" lang="en" dir="ltr">The share of sub domains met, how many are met in part or not at all, and the average maturity.</span></p></div>
+      <div class="sq-step" data-at="#domains" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مربع لكل مجال فرعي</span><span data-l="en" lang="en" dir="ltr">A square for each sub domain</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط أي مربع فتنتقل بك الصفحة إلى مجاله الفرعي.</span><span data-l="en" lang="en" dir="ltr">Press a square and the page goes to its sub domain.</span></p></div>
+      <div class="sq-step" data-at="#filter" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التصفية بحسب الحالة</span><span data-l="en" lang="en" dir="ltr">One state at a time</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اعرض المطبق وحده أو المطبق جزئيا أو غير المطبق.</span><span data-l="en" lang="en" dir="ltr">Show only what is met, met in part or not met.</span></p></div>
+      <div class="sq-step" data-at=".list tbody:nth-of-type(1)" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المجالات الفرعية</span><span data-l="en" lang="en" dir="ltr">The sub domains</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تحت كل مجال رئيسي مجالاته الفرعية برقمها في الإطار وحالة كل منها.</span><span data-l="en" lang="en" dir="ltr">Each domain has its sub domains under it, by their number in the framework, with the state of each.</span></p></div>
       <div class="sq-step" data-at="#run .two" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التشغيل</span><span data-l="en" lang="en" dir="ltr">Run it</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ثلاثة أوامر تشغل الصفحة على جهازك.</span><span data-l="en" lang="en" dir="ltr">Three commands start the page on your own machine.</span></p></div>
     </div>
     <div class="sq-go">

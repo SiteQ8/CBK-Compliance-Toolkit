@@ -69,8 +69,8 @@ th, td { text-align: left; vertical-align: middle; }
 .domains tbody tr:first-child :is(th, td) { border-top: 0; }
 .domains tbody th { width: 36%; font-weight: 600; line-height: 1.45; }
 .domains tbody th span { display: block; color: var(--soft); font-weight: 400; font-size: .875rem; }
-.cells { white-space: nowrap; }
-.cells a { display: inline-block; width: 30px; height: 30px; margin-right: 6px; border-radius: 5px; vertical-align: middle; background: center / 20px no-repeat; }
+.cells { display: grid; grid-template-columns: repeat(7, 30px); gap: 6px; }
+.cells a { display: block; height: 30px; border-radius: 5px; background: center / 20px no-repeat; }
 .cells .y { background-color: var(--mint); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%230d2340' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 10.6 8.4 14.4 15.6 6'/%3E%3C/svg%3E"); }
 .cells .p { background-color: var(--amber); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%230d2340' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M5 10h10'/%3E%3C/svg%3E"); }
 .cells .n { box-shadow: inset 0 0 0 2px var(--rose); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ffa99b' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 6l8 8M14 6l-8 8'/%3E%3C/svg%3E"); }
