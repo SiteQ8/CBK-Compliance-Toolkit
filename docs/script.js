@@ -16,6 +16,6 @@
   }
 
   buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.show); }); });
-  // a square of the dashboard leads to its subdomain, so nothing may hide it
+  // a number of the dashboard leads to its subdomain, so nothing may hide it
   document.querySelectorAll('.cells a').forEach(function (a) { a.addEventListener('click', function () { show(''); }); });
 })();
