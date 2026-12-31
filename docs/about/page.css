@@ -296,7 +296,7 @@ svg .old{fill:#c6d3ca}svg .new{fill:#17402f}svg .hx{fill:var(--ink);font-weight:
 .ids dt{padding-inline-end:16px;line-height:1.45;padding-top:13px}
 .ids dd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px 7px;align-content:center}
 .ids span{text-align:center;border-bottom:3px solid var(--ok);line-height:1;padding-block:8px 6px;font-size:15.5px}
-.ids .p{border-color:var(--warn);color:var(--warn);font-weight:600}.ids .n{border-color:var(--bad);background:var(--bad);color:#fff;font-weight:600}
+.ids .na{border-bottom:1px dashed var(--soft);color:var(--soft)}.ids .p{border-color:var(--warn);color:var(--warn);font-weight:600}.ids .n{border-color:var(--bad);background:var(--bad);color:#fff;font-weight:600}
 .pair .tab thead th{font-size:15px}
 .tab .id{color:var(--bad);margin-right:.5em}[dir=rtl] .tab .id{margin:0 0 0 .5em}
 .cost td{border-inline-start:1px solid var(--line);background:color-mix(in srgb,var(--fill) 55%,transparent)}

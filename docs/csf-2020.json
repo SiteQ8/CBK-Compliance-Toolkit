@@ -1,0 +1,71 @@
+{
+  "framework": {
+    "name": "Cybersecurity Framework for Kuwaiti Banking Sector",
+    "issuer": "Central Bank of Kuwait",
+    "version": "1.0",
+    "release_date": "January 2020",
+    "source": "https://www.cbk.gov.kw/en/images/csf-feb-2020-1_v00_tcm10-148304.pdf"
+  },
+  "domains": [
+    {
+      "id": "4",
+      "name": "Governance, Risk Management, and Compliance",
+      "subdomains": [
+        {"id": "4.1", "name": "Governance"},
+        {"id": "4.2", "name": "Cybersecurity Strategy"},
+        {"id": "4.3", "name": "Cybersecurity Policy"},
+        {"id": "4.4", "name": "Cybersecurity Risk Management"},
+        {"id": "4.5", "name": "Compliance"},
+        {"id": "4.6", "name": "Independent Audit"}
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Technology and Operations",
+      "subdomains": [
+        {"id": "5.1", "name": "Security Architecture Design"},
+        {"id": "5.2", "name": "Asset Management and Classification"},
+        {"id": "5.3", "name": "Infrastructure Security"},
+        {"id": "5.4", "name": "Secure Software Lifecycle Management"},
+        {"id": "5.5", "name": "Security Considerations for Emerging Technologies"},
+        {"id": "5.6", "name": "Access Control Management"},
+        {"id": "5.7", "name": "Cryptography"},
+        {"id": "5.8", "name": "Change and Release Management"},
+        {"id": "5.9", "name": "Capacity Management"},
+        {"id": "5.10", "name": "Data Privacy and Security"},
+        {"id": "5.11", "name": "Email Security"},
+        {"id": "5.12", "name": "Portable Device Security"},
+        {"id": "5.13", "name": "Reputation Protection"},
+        {"id": "5.14", "name": "Logging, Monitoring and Security Incident Management"},
+        {"id": "5.15", "name": "Vulnerability Management"},
+        {"id": "5.16", "name": "Human Resource Security"},
+        {"id": "5.17", "name": "Security Awareness and Training"},
+        {"id": "5.18", "name": "Physical and Environmental Security"},
+        {"id": "5.19", "name": "Business Continuity and Disaster Recovery"},
+        {"id": "5.20", "name": "Cyber Crisis Management"},
+        {"id": "5.21", "name": "Cyber Threat Intelligence Management"}
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Third Party Security",
+      "subdomains": [
+        {"id": "6.1", "name": "Third Party Outsourcing"},
+        {"id": "6.2", "name": "Cloud Security"}
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Protection of Electronic Payment Systems",
+      "subdomains": [
+        {"id": "7.1", "name": "Common Security Controls for Electronic Payment Systems"},
+        {"id": "7.2", "name": "Electronic Payment Transaction Monitoring"},
+        {"id": "7.3", "name": "Online Banking Security"},
+        {"id": "7.4", "name": "Mobile Banking Security"},
+        {"id": "7.5", "name": "Payment Card Information"},
+        {"id": "7.6", "name": "Customer Self Service Machines"},
+        {"id": "7.7", "name": "Contactless Technology"}
+      ]
+    }
+  ]
+}
